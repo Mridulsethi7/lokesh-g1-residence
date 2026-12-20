@@ -21,7 +21,12 @@ Workflow: AutoCAD (2D drawings) → Revit (3D model) → Blender (walkthrough).
 | `drawings/` | Full 6-sheet A3 drawing set as PDF and DXF (open the DXF in AutoCAD) |
 | `drawings/png/` | Each sheet as an image: site plan, ground floor, first floor, elevations, section A-A with opening schedule, services and safety |
 | `drawings/line-plan/` | Ground floor line plan (PDF and PNG) |
-| `3d/` | 3D section-box view of the first floor |
+| `revit/` | Revit model (`LOKESH_G+1_Residence.rvt`) |
+| `revit/preview/` | Exported Revit views: front 3D, GF/FF section boxes, floor plans |
+| `blender/` | Blender walkthrough scenes (`.blend`), the model exported as FBX/OBJ, and the walkthrough camera, caption and video-assembly scripts |
 | `walkthrough/` | Walkthrough videos (original and v2 at 1080p) |
 | `ieee-abstract/` | One-page IEEE-format abstract (DOCX and PDF) |
+| `revit-bridge/` | C# Revit add-in source and the JSON model data used to build the Revit model (compiled binaries not included) |
 | `source/` | Python scripts that generate the drawing set (`python build.py <output_dir>`; all walls, openings and rooms are defined in `geom.py`) |
+
+Not included: the ~1,900 rendered Blender frames (about 1.8 GB). The final videos in `walkthrough/` are made from them.

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Claude Revit Bridge</Name>
+    <Assembly>C:\Users\mridul sethi\OneDrive\Desktop\LOKESH-BSCP\02_Revit_bridge\bin\ClaudeRevitBridge.dll</Assembly>
+    <AddInId>6f1c9a52-3d7e-4b8a-9c21-a7d5e0b4c311</AddInId>
+    <FullClassName>ClaudeRevitBridge.App</FullClassName>
+    <VendorId>CLAUDE</VendorId>
+    <VendorDescription>Claude bridge for LOKESH-BSCP</VendorDescription>
+  </AddIn>
+</RevitAddIns>

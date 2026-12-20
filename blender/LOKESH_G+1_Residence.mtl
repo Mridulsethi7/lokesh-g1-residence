@@ -1,0 +1,84 @@
+newmtl Interior_Plaster_-_White_Emulsion
+Kd 0.961 0.953 0.933
+d 1
+
+newmtl Exterior_Plaster_-_Cream_Paint
+Kd 0.925 0.886 0.8
+d 1
+
+newmtl Default_Wall
+Kd 0.502 0.502 0.502
+d 1
+
+newmtl Plinth_-_Sadarahalli_Granite
+Kd 0.431 0.416 0.392
+d 1
+
+newmtl Compound_Wall_-_Grey_Texture_Paint
+Kd 0.647 0.627 0.588
+d 1
+
+newmtl RCC_M25
+Kd 0.667 0.667 0.659
+d 1
+
+newmtl Vitrified_Tile_600x600_-_Ivory
+Kd 0.886 0.847 0.769
+d 1
+
+newmtl Site_-_Lawn
+Kd 0.361 0.549 0.235
+d 1
+
+newmtl Site_-_Interlocking_Pavers
+Kd 0.588 0.51 0.451
+d 1
+
+newmtl Stair_-_Granite_Treads
+Kd 0.235 0.227 0.22
+d 1
+
+newmtl Door_-_Panel
+Kd 0.824 0.624 0.373
+d 1
+
+newmtl Glass
+Kd 0 0.502 0.753
+d 0.25
+
+newmtl Door_-_Frame
+Kd 0.463 0.275 0.2
+d 1
+
+newmtl Clad_-_White
+Kd 0 0 0
+d 1
+
+newmtl Wood_-_Stained
+Kd 0.878 0.698 0.494
+d 1
+
+newmtl Trim
+Kd 0.878 0.698 0.494
+d 1
+
+newmtl Sash
+Kd 0.878 0.698 0.494
+d 1
+
+newmtl Paints_and_Coatings
+Kd 0.976 0.976 0.976
+d 1
+
+newmtl Cherry
+Kd 0.886 0.694 0.502
+d 1
+
+newmtl Default
+Kd 0.498 0.498 0.498
+d 1
+
+newmtl Terrace_-_Weathering_Course_+_Tiles
+Kd 0.745 0.471 0.373
+d 1
+

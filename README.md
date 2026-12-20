@@ -24,3 +24,4 @@ Workflow: AutoCAD (2D drawings) → Revit (3D model) → Blender (walkthrough).
 | `3d/` | 3D section-box view of the first floor |
 | `walkthrough/` | Walkthrough videos (original and v2 at 1080p) |
 | `ieee-abstract/` | One-page IEEE-format abstract (DOCX and PDF) |
+| `source/` | Python scripts that generate the drawing set (`python build.py <output_dir>`; all walls, openings and rooms are defined in `geom.py`) |
